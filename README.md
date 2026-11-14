@@ -134,3 +134,26 @@ How I collaborated with my partner today:
 - As a result, I learned that helping someone can be somewhat hard due to difficulties in frustration management.
 
 
+# W11
+
+# Activity 2
+
+- Playtesting Goal: Determine whether or not the player can use food on food and food on cookware
+- Question for Playtesters (Post Playtest): Do the interactables make sense?
+
+Playtesting Notes
+- Lack of clarity to place interactables
+- Need more modeling or temp text TMP
+- Probably need directions for each cookware
+- Probably make a sens slider
+- Def need to change the pickup to not do that thing where it breaks to easy
+- Asked themselv: what can i do with (good)
+- Need some negative indicator that food placed in loc zone is not usae
+- He put the meat on top of the meat grinder (makes sense) ill change that for the top
+- Make temp asset for the meat grinder too
+- Change minced meat to grinded meat
+- Cookbook would probably be preferable to posters for quick reference
+
+# Activity 3: Update Task list on Trello
+
+
