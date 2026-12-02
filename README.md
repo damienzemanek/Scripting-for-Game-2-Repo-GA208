@@ -171,8 +171,9 @@ Playtesting Notes
 - Post Processing affects look of entire screen: ex: Bloom, Vignette
 
 # Activity 2 - Playtest
-<img width="886" height="561" alt="image" src="https://github.com/user-attachments/assets/be0a8455-28f2-472e-8eda-e92cdd083078" />
-Q to Ask: Was it interesting/fun to determine a course of action in using the cookware + Ingredients?
+- Playtest Document Snapshot:
+- <img width="886" height="561" alt="image" src="https://github.com/user-attachments/assets/be0a8455-28f2-472e-8eda-e92cdd083078" />
+- Q to Ask: Was it interesting/fun to determine a course of action in using the cookware + Ingredients?
 
 # Activity 3 - Task Check-In
 Task I Worked on On W12's In-Class Day: Better Pickup System / Carrying Items + Fixes to Stove Functionality
