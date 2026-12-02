@@ -136,10 +136,10 @@ How I collaborated with my partner today:
 
 # W11
 
-# Activity 1 - Notes
+### Activity 1 - Notes
 - No Notes Needed
 
-# Activity 2
+### Activity 2
 
 - Playtesting Goal: Determine whether or not the player can use food on food and food on cookware
 - Question for Playtesters (Post Playtest): Do the interactables make sense?
@@ -157,12 +157,12 @@ Playtesting Notes
 - Change minced meat to grinded meat
 - Cookbook would probably be preferable to posters for quick reference
 
-# Activity 3: Update Task list on Trello
+### Activity 3: Update Task list on Trello
 
 
 # W12
 
-# Activity 1 - Notes
+### Activity 1 - Notes
 - Rendering Pipline: Sequence of instructions for drawing scenes
 - Shaders use a specific RP (Render Pipeline)
 - Shaders made for 1 RP will not work for another
@@ -170,14 +170,14 @@ Playtesting Notes
 - If the RP Asset is EMPTY the Project is using BUILT-IN RP
 - Post Processing affects look of entire screen: ex: Bloom, Vignette
 
-# Activity 2 - Playtest
+### Activity 2 - Playtest
 - Playtest Document Snapshot:
 - <img width="886" height="561" alt="image" src="https://github.com/user-attachments/assets/be0a8455-28f2-472e-8eda-e92cdd083078" />
 - Q to Ask: Was it interesting/fun to determine a course of action in using the cookware + Ingredients?
 
-# Activity 3 - Task Check-In
+### Activity 3 - Task Check-In
 Task I Worked on On W12's In-Class Day: Better Pickup System / Carrying Items + Fixes to Stove Functionality
 
-# Activity 4 - Work on the Final
+### Activity 4 - Work on the Final
 Link to a Significant Commit that I made on the final project: [GITHUB COMMIT](https://github.com/damienzemanek/tacotruckgame/commit/4b48687ce3c58a3123b303019e2566ad33246b57#diff-4a9d84f7d1619b5e8a6ee3d7020c753c87a672ef35cbcdaea7f3b9068ad041fc) 
 Description (1-2 Sentances): This commit I successfully managed to Implement a better player pickup system for Items. Based on feedback from previous playtests, Playtesters noted that the Pickup felt hard to use/difficult to hold or move with items due to when items bumped into any surface it would auto drop the Item. (This was due to the Joint Breakage values) In order to change this I altered `Grabber.cs` especially to made the `Rigidbody` of the pickup `kinematic` and use `Vector3.SmoothDamp` in `FixedUpdate` too move the Pickup item to a Inspector defined `Transform.` This eliminated the finicky holding and when playtested again, playtesters noted it felt significantly better and they had an easier time using the mechanic.
